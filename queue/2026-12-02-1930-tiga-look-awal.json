@@ -1,0 +1,81 @@
+{
+  "id": "2026-12-02-1930-tiga-look-awal",
+  "status": "draft",
+  "scheduled_at": "2026-12-02T19:30:00+08:00",
+  "series": "pilih-outfit",
+  "text": "kalau hari ini harus pilih satu, kamu pilih yang mana? 👀\n\n1. merah + motif bunga\n2. kemeja pink + plisket hitam\n3. putih + rok rajut\n\ntasnya ikut ganti, mood-nya juga. tim 1, 2, atau 3?",
+  "reply_text": "📌Tops:\n1. https://shopee.co.id/product/840080024/49050524995\n2. https://shopee.co.id/product/23077062/42806712263\n3. https://shopee.co.id/product/23077062/56205708430\n📌Bottoms: https://shopee.co.id/shop/52784306\n📌Bags:\n1. https://shopee.co.id/product/948655074/24922439597\n2. https://shopee.co.id/product/391877048/19385076281\n3. https://shopee.co.id/product/391877048/15288522809",
+  "reply_text_lanjutan": [
+    "📌Shoes:\n1. https://shopee.co.id/product/91815322/49302624650\n2. https://shopee.co.id/product/256232958/44226983256\n3. https://shopee.co.id/product/256232958/10911384631\n\nLink toko biasa, bukan afiliasi · visual AI"
+  ],
+  "images": [
+    "images/2026-12-02-1930-tiga-look-awal-1.png",
+    "images/2026-12-02-1930-tiga-look-awal-2.png",
+    "images/2026-12-02-1930-tiga-look-awal-3.png"
+  ],
+  "ai_image": true,
+  "image_source": "openai-imagegen",
+  "products": [
+    {
+      "item": "Joybasic Everyday Knit Cardigan lengan Pendek",
+      "shop": "Joybasic Official Shop",
+      "url": "https://shopee.co.id/product/840080024/49050524995"
+    },
+    {
+      "item": "CWJ DAISY KNIT PANTS",
+      "shop": "celanawanita.jkt",
+      "url": "https://shopee.co.id/product/52784306/27972277160"
+    },
+    {
+      "item": "TRND KIRA SB021",
+      "shop": "TRND Style Indonesia",
+      "url": "https://shopee.co.id/product/948655074/24922439597"
+    },
+    {
+      "item": "Katakita Daisy Flatshoes",
+      "shop": "Katakita Official Shop",
+      "url": "https://shopee.co.id/product/91815322/49302624650"
+    },
+    {
+      "item": "ECINOS Striped Oversized Shirt",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/42806712263"
+    },
+    {
+      "item": "CWJ MAISON PANTS",
+      "shop": "celanawanita.jkt",
+      "url": "https://shopee.co.id/product/52784306/15291535788"
+    },
+    {
+      "item": "Hirakiya Nisya Tote Bag",
+      "shop": "Hirakiya Official Shop",
+      "url": "https://shopee.co.id/product/391877048/19385076281"
+    },
+    {
+      "item": "Magdiel Grace Sandal Heels",
+      "shop": "Magdiel Official Store",
+      "url": "https://shopee.co.id/product/256232958/44226983256"
+    },
+    {
+      "item": "ECINOS Aster Side Button Top",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/56205708430"
+    },
+    {
+      "item": "CWJ ORION LONG SKIRT",
+      "shop": "celanawanita.jkt",
+      "url": "https://shopee.co.id/product/52784306/23887683489"
+    },
+    {
+      "item": "Hirakiya Afa Sling Bag",
+      "shop": "Hirakiya Official Shop",
+      "url": "https://shopee.co.id/product/391877048/15288522809"
+    },
+    {
+      "item": "Magdiel Valen Heels Tali 5 cm",
+      "shop": "Magdiel Official Store",
+      "url": "https://shopee.co.id/product/256232958/10911384631"
+    }
+  ],
+  "approval_note": "Pemilik meminta dijadwalkan pada 30 November 2026 (3 posting/hari). Link toko biasa, bukan afiliasi."
+}

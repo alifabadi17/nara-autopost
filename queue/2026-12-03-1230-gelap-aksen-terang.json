@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-03-1230-gelap-aksen-terang",
+  "status": "draft",
+  "scheduled_at": "2026-12-03T12:30:00+08:00",
+  "series": "pilih-outfit",
+  "text": "tim warna gelap, pilih pasangan bawahanmu 🖤\n\nburgundy + cargo · polo navy + skort taupe · kemeja teal + rok mermaid.\n\npilih look 1, 2, atau 3?",
+  "reply_text": "📌Tops: https://shopee.co.id/ecinos.id\n📌Bottoms: https://shopee.co.id/ecinos.id\n📌Bags:\n1. https://shopee.co.id/product/948655074/24922439597\n2. https://shopee.co.id/product/391877048/15288522809\n3. https://shopee.co.id/product/391877048/19385076281\n📌Shoes:\n1. https://shopee.co.id/product/91815322/49302624650\n2. https://shopee.co.id/product/256232958/10911384631\n3. https://shopee.co.id/product/256232958/44226983256\n\nLink toko biasa, bukan afiliasi · visual AI",
+  "images": [
+    "images/2026-12-03-1230-gelap-aksen-terang-1.png",
+    "images/2026-12-03-1230-gelap-aksen-terang-2.png",
+    "images/2026-12-03-1230-gelap-aksen-terang-3.png"
+  ],
+  "ai_image": true,
+  "image_source": "openai-imagegen",
+  "products": [
+    {
+      "item": "ECINOS - Anya Knitted Cardigan",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/27515781489"
+    },
+    {
+      "item": "ECINOS - Darkest Cargo Pants",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/12896330770"
+    },
+    {
+      "item": "TRND KIRA SB021",
+      "shop": "TRND Style Indonesia",
+      "url": "https://shopee.co.id/product/948655074/24922439597"
+    },
+    {
+      "item": "Katakita Daisy Flatshoes",
+      "shop": "Katakita Official Shop",
+      "url": "https://shopee.co.id/product/91815322/49302624650"
+    },
+    {
+      "item": "ECINOS - Blair Oversized Polo Sweater",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/43914313614"
+    },
+    {
+      "item": "ECINOS - Solene Pleated Mini Skort",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/47500496781"
+    },
+    {
+      "item": "Hirakiya Afa Sling Bag",
+      "shop": "Hirakiya Official Shop",
+      "url": "https://shopee.co.id/product/391877048/15288522809"
+    },
+    {
+      "item": "Magdiel Valen Heels Tali 5 cm",
+      "shop": "Magdiel Official Store",
+      "url": "https://shopee.co.id/product/256232958/10911384631"
+    },
+    {
+      "item": "ECINOS - 100% Cotton Oversized Shirt",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/42506720950"
+    },
+    {
+      "item": "ECINOS - Lunar Mermaid Skirt",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/22518790543"
+    },
+    {
+      "item": "Hirakiya Nisya Tote Bag",
+      "shop": "Hirakiya Official Shop",
+      "url": "https://shopee.co.id/product/391877048/19385076281"
+    },
+    {
+      "item": "Magdiel Grace Sandal Heels",
+      "shop": "Magdiel Official Store",
+      "url": "https://shopee.co.id/product/256232958/44226983256"
+    }
+  ],
+  "approval_note": "Pemilik meminta dijadwalkan pada 30 November 2026 (3 posting/hari). Link toko biasa, bukan afiliasi."
+}

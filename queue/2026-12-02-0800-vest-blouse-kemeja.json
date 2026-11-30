@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-02-0800-vest-blouse-kemeja",
+  "status": "draft",
+  "scheduled_at": "2026-12-02T08:00:00+08:00",
+  "series": "pilih-outfit",
+  "text": "nggak selalu harus jeans buat outfit santai 🤍\n\nvest + celana panjang, blouse + skort, atau kemeja + rok midi?\n\nkalau buat jalan sore, kamu pilih 1, 2, atau 3?",
+  "reply_text": "📌Tops: https://shopee.co.id/ecinos.id\n📌Bottoms: https://shopee.co.id/ecinos.id\n📌Bags:\n1. https://shopee.co.id/product/391877048/19385076281\n2. https://shopee.co.id/product/391877048/15288522809\n3. https://shopee.co.id/product/948655074/24922439597\n📌Shoes:\n1. https://shopee.co.id/product/256232958/10911384631\n2. https://shopee.co.id/product/91815322/49302624650\n3. https://shopee.co.id/product/256232958/44226983256\n\nLink toko biasa, bukan afiliasi · visual AI",
+  "images": [
+    "images/2026-12-02-0800-vest-blouse-kemeja-1.png",
+    "images/2026-12-02-0800-vest-blouse-kemeja-2.png",
+    "images/2026-12-02-0800-vest-blouse-kemeja-3.png"
+  ],
+  "ai_image": true,
+  "image_source": "openai-imagegen",
+  "products": [
+    {
+      "item": "Eros Linen Vest 2.0 — putih",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/26054780484"
+    },
+    {
+      "item": "Rowan Pleated Wide Leg Trousers — Oat",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/42764316154"
+    },
+    {
+      "item": "Nisya Tote — Dark Walnut",
+      "shop": "Hirakiya",
+      "url": "https://shopee.co.id/product/391877048/19385076281"
+    },
+    {
+      "item": "Valen Heels 5 cm — burgundy sesuai foto",
+      "shop": "Magdiel",
+      "url": "https://shopee.co.id/product/256232958/10911384631"
+    },
+    {
+      "item": "Decades Top — hitam",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/24902539362"
+    },
+    {
+      "item": "Ludus Linen Skort 2.0 — beige",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/28204606225"
+    },
+    {
+      "item": "Afa Sling Bag — ivory",
+      "shop": "Hirakiya",
+      "url": "https://shopee.co.id/product/391877048/15288522809"
+    },
+    {
+      "item": "Daisy Flatshoes — black",
+      "shop": "Katakita",
+      "url": "https://shopee.co.id/product/91815322/49302624650"
+    },
+    {
+      "item": "Years Top — biru muda sesuai foto",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/25502539314"
+    },
+    {
+      "item": "Elene Pleated Midi Skirt — Grey Pinstriped",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/53350471976"
+    },
+    {
+      "item": "Kira SB021 — hitam",
+      "shop": "TRND",
+      "url": "https://shopee.co.id/product/948655074/24922439597"
+    },
+    {
+      "item": "Grace Heels — hitam",
+      "shop": "Magdiel",
+      "url": "https://shopee.co.id/product/256232958/44226983256"
+    }
+  ],
+  "approval_note": "Pemilik meminta dijadwalkan pada 30 November 2026 (3 posting/hari). Link toko biasa, bukan afiliasi."
+}

@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-01-1230-daily-santai",
+  "status": "draft",
+  "scheduled_at": "2026-12-01T12:30:00+08:00",
+  "series": "pilih-outfit",
+  "text": "Cuma mau keluar sebentar, tapi tetap pengin outfit-nya enak dilihat 🤎\n\n4 ide daily outfit buat ngopi, belanja kecil, atau jalan sore.\nKamu paling sering pakai gaya nomor berapa?\n\nVisual AI untuk inspirasi styling.",
+  "reply_text": "📌Tops: https://shopee.co.id/ecinos.id\n📌Bottoms: https://shopee.co.id/ecinos.id\n📌Bags:\n1, 4. https://shopee.co.id/product/391877048/15288522809\n2. https://shopee.co.id/product/391877048/19385076281\n3. https://shopee.co.id/product/948655074/24922439597\n📌Shoes: https://shopee.co.id/product/91815322/49302624650\n\nLink toko biasa, bukan afiliasi · visual AI",
+  "images": [
+    "images/2026-12-01-1230-daily-santai-1.png",
+    "images/2026-12-01-1230-daily-santai-2.png",
+    "images/2026-12-01-1230-daily-santai-3.png",
+    "images/2026-12-01-1230-daily-santai-4.png"
+  ],
+  "ai_image": true,
+  "image_source": "openai-imagegen",
+  "products": [
+    {
+      "item": "ECINOS - Elio Oversized Raglan Top",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/42383428799"
+    },
+    {
+      "item": "ECINOS - Daphne A-line Shorts",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/56815757888"
+    },
+    {
+      "item": "Hirakiya Afa Sling Bag",
+      "shop": "Hirakiya Official Shop",
+      "url": "https://shopee.co.id/product/391877048/15288522809"
+    },
+    {
+      "item": "Katakita Daisy Flatshoes",
+      "shop": "Katakita Official Shop",
+      "url": "https://shopee.co.id/product/91815322/49302624650"
+    },
+    {
+      "item": "ECINOS - Aimee Ribbed Top",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/44765774200"
+    },
+    {
+      "item": "ECINOS - DENIM Straight Jeans",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/27115769223"
+    },
+    {
+      "item": "Hirakiya Nisya Tote Bag",
+      "shop": "Hirakiya Official Shop",
+      "url": "https://shopee.co.id/product/391877048/19385076281"
+    },
+    {
+      "item": "ECINOS - Marsh Button Up Tencel Tanktop",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/48221924629"
+    },
+    {
+      "item": "TRND KIRA SB021",
+      "shop": "TRND Style Indonesia",
+      "url": "https://shopee.co.id/product/948655074/24922439597"
+    },
+    {
+      "item": "ECINOS - Sasa Fitted Shirt",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/48565778603"
+    },
+    {
+      "item": "ECINOS - Emily Pleated Balloon Sweatpants",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/54915753512"
+    }
+  ],
+  "approval_note": "Pemilik meminta dijadwalkan pada 30 November 2026 (3 posting/hari). Link toko biasa, bukan afiliasi."
+}

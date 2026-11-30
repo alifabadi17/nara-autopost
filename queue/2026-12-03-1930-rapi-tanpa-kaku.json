@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-03-1930-rapi-tanpa-kaku",
+  "status": "draft",
+  "scheduled_at": "2026-12-03T19:30:00+08:00",
+  "series": "pilih-outfit",
+  "text": "mau terlihat rapi, tapi nggak pengen terasa kaku?\n\nkemeja butter + celana taupe · twisted merah + jeans putih · rugby garis + rok midi.\n\npilih look 1, 2, atau 3?",
+  "reply_text": "📌Tops: https://shopee.co.id/ecinos.id\n📌Bottoms: https://shopee.co.id/ecinos.id\n📌Bags:\n1. https://shopee.co.id/product/391877048/19385076281\n2. https://shopee.co.id/product/948655074/24922439597\n3. https://shopee.co.id/product/391877048/15288522809\n📌Shoes:\n1. https://shopee.co.id/product/91815322/49302624650\n2. https://shopee.co.id/product/256232958/44226983256\n3. https://shopee.co.id/product/256232958/10911384631\n\nLink toko biasa, bukan afiliasi · visual AI",
+  "images": [
+    "images/2026-12-03-1930-rapi-tanpa-kaku-1.png",
+    "images/2026-12-03-1930-rapi-tanpa-kaku-2.png",
+    "images/2026-12-03-1930-rapi-tanpa-kaku-3.png"
+  ],
+  "ai_image": true,
+  "image_source": "openai-imagegen",
+  "products": [
+    {
+      "item": "ECINOS - Lawyer Fitted Shirt 2.0",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/25226713910"
+    },
+    {
+      "item": "ECINOS - Museum 2.0 Pants",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/22128856885"
+    },
+    {
+      "item": "Hirakiya Nisya Tote Bag",
+      "shop": "Hirakiya Official Shop",
+      "url": "https://shopee.co.id/product/391877048/19385076281"
+    },
+    {
+      "item": "Katakita Daisy Flatshoes",
+      "shop": "Katakita Official Shop",
+      "url": "https://shopee.co.id/product/91815322/49302624650"
+    },
+    {
+      "item": "ECINOS - Marketing Twisted Knit Top",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/23989947333"
+    },
+    {
+      "item": "ECINOS - DENIM Straight Jeans",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/27115769223"
+    },
+    {
+      "item": "TRND KIRA SB021",
+      "shop": "TRND Style Indonesia",
+      "url": "https://shopee.co.id/product/948655074/24922439597"
+    },
+    {
+      "item": "Magdiel Grace Sandal Heels",
+      "shop": "Magdiel Official Store",
+      "url": "https://shopee.co.id/product/256232958/44226983256"
+    },
+    {
+      "item": "ECINOS - Ivy Striped Cotton Rugby Shirt",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/56702394330"
+    },
+    {
+      "item": "ECINOS Elene Pleated Midi Skirt",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/53350471976"
+    },
+    {
+      "item": "Hirakiya Afa Sling Bag",
+      "shop": "Hirakiya Official Shop",
+      "url": "https://shopee.co.id/product/391877048/15288522809"
+    },
+    {
+      "item": "Magdiel Valen Heels Tali 5 cm",
+      "shop": "Magdiel Official Store",
+      "url": "https://shopee.co.id/product/256232958/10911384631"
+    }
+  ],
+  "approval_note": "Pemilik meminta dijadwalkan pada 30 November 2026 (3 posting/hari). Link toko biasa, bukan afiliasi."
+}
