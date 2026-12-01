@@ -1,0 +1,44 @@
+name: Balas komentar
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"   # tiap 30 menit (GitHub sering menunda)
+  workflow_dispatch:
+    inputs:
+      uji:
+        description: "Mode uji: tampilkan draf balasan tanpa memposting"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nara-post
+  cancel-in-progress: false
+
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Baca komentar baru dan balas sebagai Nara
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 -m nara balas-komentar ${{ inputs.uji && '--uji' || '' }}
+
+      - name: Simpan riwayat balasan
+        run: |
+          git config user.name "nara-bot"
+          git config user.email "nara-bot@users.noreply.github.com"
+          git add replies
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "Riwayat balas komentar"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

@@ -97,3 +97,14 @@ Pakai sebagai sumber utama saat memilih produk. Jangan pakai link afiliasi atau 
 ## Data performa
 `queue/*.json` yang sudah terposting berisi `insights` (views, likes, replies, reposts, quotes, shares),
 diperbarui tiap malam. Pakai ini untuk memilih hook dan jam yang berhasil.
+
+## Balas komentar otomatis & engagement harian (1 Des 2026)
+- Workflow `Balas komentar` (tiap ±30 menit): `python3 -m nara balas-komentar` membaca komentar baru di
+  postingan 7 hari terakhir (lewat `/conversation`) dan membalas sebagai Nara memakai model teks Gemini.
+  Hanya komentar yang ditujukan ke Nara (ke postingan atau ke balasan Nara). Maks `autoreply_max_per_run`
+  per putaran. Spam/kebencian dilewati. URL hanya boleh dari `products` postingan yang link-nya
+  "bukan afiliasi", dan diberi label otomatis. Riwayat di `replies/state.json`. Saklar: `autoreply_enabled`.
+- Workflow `Engagement harian` (06.30 WITA): cari postingan fashion lewat keyword search, buat issue
+  berlabel `engagement-nara` berisi 15 link + saran komentar. Like & komentar DIPOSTING MANUAL oleh pemilik;
+  jangan pernah mengotomatiskan like/komentar ke postingan orang lain (melanggar aturan Meta).
+- Jalankan manual dengan input `uji` = true untuk melihat draf tanpa memposting.

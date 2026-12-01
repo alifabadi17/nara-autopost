@@ -72,3 +72,66 @@ def generate_image(key, model, prompt, refs=(), aspect_ratio="4:5"):
                 return base64.b64decode(blob["data"]), blob.get("mimeType") or blob.get("mime_type")
     reason = (data.get("candidates") or [{}])[0].get("finishReason") or data.get("promptFeedback")
     raise GeminiError(f"Tidak ada gambar di respons (alasan: {reason})")
+
+
+TEXT_FALLBACKS = ("gemini-2.5-flash", "gemini-flash-latest", "gemini-2.0-flash")
+
+
+def text_models(key):
+    """Model teks 'flash' yang mendukung generateContent, terbaru dulu (tanpa image/tts/live/embedding)."""
+    data = _call("GET", "models?pageSize=200", key)
+    out = []
+    for m in data.get("models", []):
+        name = m.get("name", "").split("/", 1)[-1]
+        if "flash" not in name or "generateContent" not in m.get("supportedGenerationMethods", []):
+            continue
+        if any(bad in name for bad in ("image", "tts", "live", "embedding", "audio", "lite", "thinking")):
+            continue
+        out.append(name)
+    return sorted(out, key=lambda n: ("preview" in n or "exp" in n, [-ord(c) for c in n]))
+
+
+def generate_json(key, model, prompt, temperature=0.8):
+    """Minta jawaban JSON dari model teks. Kembalikan objek Python."""
+    body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": temperature}}
+    data = _call("POST", f"models/{model}:generateContent", key, body, timeout=120)
+    texts = [p.get("text", "") for c in data.get("candidates", []) for p in c.get("content", {}).get("parts", [])]
+    raw = "".join(texts).strip()
+    if not raw:
+        reason = (data.get("candidates") or [{}])[0].get("finishReason") or data.get("promptFeedback")
+        raise GeminiError(f"Jawaban kosong (alasan: {reason})")
+    try:
+        return json.loads(raw)
+    except ValueError:
+        raise GeminiError(f"Jawaban bukan JSON: {raw[:200]}") from None
+
+
+class TextGen:
+    """Pembungkus yang memilih model teks sekali, lalu mencoba cadangan kalau model ditolak."""
+
+    def __init__(self, key, preferred=""):
+        if not key:
+            raise GeminiError("GEMINI_API_KEY kosong")
+        self.key = key
+        candidates = [preferred] if preferred else []
+        try:
+            candidates += text_models(key)
+        except GeminiError:
+            pass
+        candidates += list(TEXT_FALLBACKS)
+        self.candidates = list(dict.fromkeys(c for c in candidates if c))
+        self.model = None
+
+    def __call__(self, prompt):
+        errors = []
+        for model in ([self.model] if self.model else []) + self.candidates:
+            try:
+                out = generate_json(self.key, model, prompt)
+                self.model = model
+                return out
+            except GeminiError as e:
+                errors.append(f"{model}: {e}")
+                if "HTTP 404" not in str(e) and "HTTP 403" not in str(e) and "HTTP 429" not in str(e):
+                    break
+        raise GeminiError(" | ".join(errors[-3:]))

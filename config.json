@@ -20,5 +20,22 @@
   "veto_window_hours": 2,
   "gemini_model": "",
   "gen_max_per_day": 0,
-  "image_aspect_ratio": "4:5"
+  "image_aspect_ratio": "4:5",
+  "autoreply_enabled": false,
+  "autoreply_days": 7,
+  "autoreply_max_per_run": 8,
+  "autoreply_max_comment_age_hours": 72,
+  "text_model": "",
+  "engage_per_day": 15,
+  "engage_max_post_age_hours": 72,
+  "engage_keywords": [
+    "ootd",
+    "outfit kantor",
+    "mix and match outfit",
+    "outfit kuliah",
+    "spill outfit",
+    "padu padan baju",
+    "outfit hangout",
+    "racun shopee baju"
+  ]
 }

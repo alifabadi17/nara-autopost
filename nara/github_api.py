@@ -58,3 +58,16 @@ class GitHub:
 
     def comment(self, number, body):
         return self._req("POST", f"/repos/{self.repo}/issues/{number}/comments", {"body": body})
+
+    def replace_engage_issue(self, title, body, label="engagement-nara"):
+        """Tutup daftar engagement lama, buat yang baru. Kembalikan nomor issue baru."""
+        try:
+            self._req("GET", f"/repos/{self.repo}/labels/{label}")
+        except GitHubError:
+            self._req("POST", f"/repos/{self.repo}/labels",
+                      {"name": label, "color": "bfdadc", "description": "Daftar engagement harian Nara"})
+        for old in self._req("GET", f"/repos/{self.repo}/issues?labels={label}&state=open&per_page=20") or []:
+            if "pull_request" not in old:
+                self._req("PATCH", f"/repos/{self.repo}/issues/{old['number']}", {"state": "closed"})
+        return self._req("POST", f"/repos/{self.repo}/issues",
+                         {"title": title, "body": body, "labels": [label]})["number"]

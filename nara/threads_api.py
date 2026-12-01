@@ -100,6 +100,18 @@ class Threads:
             out[item["name"]] = item.get("total_value", {}).get("value", values[0].get("value"))
         return out
 
+    def conversation(self, media_id, max_pages=5):
+        """Semua balasan (semua tingkat) di bawah satu postingan milik akun ini."""
+        fields = "id,text,username,timestamp,replied_to,is_reply_owned_by_me,hide_status"
+        out, after = [], None
+        for _ in range(max_pages):
+            data = self._get(f"{media_id}/conversation", fields=fields, reverse="false", after=after)
+            out += data.get("data", [])
+            after = (data.get("paging") or {}).get("cursors", {}).get("after")
+            if not after or not (data.get("paging") or {}).get("next"):
+                break
+        return out
+
     def keyword_search(self, q, search_type="TOP", limit=25):
         fields = "id,text,permalink,timestamp,username,media_type"
         return self._get("keyword_search", q=q, search_type=search_type, fields=fields,

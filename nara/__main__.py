@@ -1,4 +1,4 @@
-"""Perintah: python -m nara [validate|sync|post|generate|watermark|gemini-test|insights|refresh-token|whoami]"""
+"""Perintah: python -m nara [validate|sync|post|generate|watermark|gemini-test|insights|refresh-token|whoami|balas-komentar|engagement] [--uji]"""
 import os
 import sys
 
@@ -185,6 +185,48 @@ def cmd_boards():
     return 0
 
 
+def _summary(lines):
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if path and lines:
+        with open(path, "a", encoding="utf-8") as f:
+            f.write("\n".join(f"- {l}" if not l.startswith(("#", "-", " ", ">")) else l for l in lines) + "\n")
+
+
+def cmd_balas_komentar(dry_run):
+    from . import engage
+    from .gemini import TextGen
+    cfg = core.load_config()
+    if not cfg.get("autoreply_enabled") and not dry_run:
+        print("Balas komentar otomatis dimatikan (autoreply_enabled = false).")
+        return 0
+    gen = TextGen(_gemini_key(), cfg.get("text_model", ""))
+    state = engage.load_state()
+    notes = engage.run_autoreply(_threads(), gen, core.load_posts(), cfg, state, dry_run=dry_run)
+    if not dry_run:
+        engage.save_state(state)
+    lines = [f"model: {gen.model or '-'}"] + (notes or ["tidak ada komentar baru"])
+    print("\n".join(lines))
+    _summary(["# Balas komentar" + (" (uji, tidak diposting)" if dry_run else "")] + lines)
+    return 0
+
+
+def cmd_engagement(dry_run):
+    from . import engage
+    from .gemini import TextGen
+    from .github_api import GitHub
+    cfg = core.load_config()
+    gen = TextGen(_gemini_key(), cfg.get("text_model", ""))
+    state = engage.load_state()
+    logs = []
+    log = lambda m: (print(m), logs.append(m))
+    number = engage.run_engage(_threads(), gen, None if dry_run else GitHub(), cfg, state, dry_run=dry_run, log=log)
+    if number:
+        engage.save_state(state)
+        log(f"Daftar engagement dibuat: issue #{number}")
+    _summary(["# Engagement harian" + (" (uji)" if dry_run else "")] + logs)
+    return 0
+
+
 def cmd_whoami():
     me = _threads().me()
     print(f"Token valid untuk @{me.get('username')} (id {me.get('id')}).")
@@ -217,6 +259,11 @@ def main(argv):
             return cmd_fetch_products()
         if cmd == "boards":
             return cmd_boards()
+        dry = "--uji" in argv
+        if cmd == "balas-komentar":
+            return cmd_balas_komentar(dry)
+        if cmd == "engagement":
+            return cmd_engagement(dry)
         if cmd == "whoami":
             return cmd_whoami()
     except ThreadsError as e:
