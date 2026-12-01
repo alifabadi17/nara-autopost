@@ -1,8 +1,8 @@
 name: Engagement harian
 
 on:
-  schedule:
-    - cron: "30 22 * * *"   # tiap hari 06:30 WITA
+  # Jadwal dimatikan: keyword_search butuh izin threads_keyword_search (belum disetujui Meta, HTTP 403).
+  # Daftar engagement harian dibuat oleh tugas terjadwal Claude di Mac pemilik (membaca pencarian Threads).
   workflow_dispatch:
     inputs:
       uji:

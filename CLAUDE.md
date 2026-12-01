@@ -104,7 +104,8 @@ diperbarui tiap malam. Pakai ini untuk memilih hook dan jam yang berhasil.
   Hanya komentar yang ditujukan ke Nara (ke postingan atau ke balasan Nara). Maks `autoreply_max_per_run`
   per putaran. Spam/kebencian dilewati. URL hanya boleh dari `products` postingan yang link-nya
   "bukan afiliasi", dan diberi label otomatis. Riwayat di `replies/state.json`. Saklar: `autoreply_enabled`.
-- Workflow `Engagement harian` (06.30 WITA): cari postingan fashion lewat keyword search, buat issue
+- Workflow `Engagement harian` (manual saja; API keyword search ditolak 403 sampai izin disetujui Meta). Saat ini
+  daftarnya dibuat tugas terjadwal Claude di Mac pemilik (06.30 WITA) dari halaman pencarian Threads. Format: issue
   berlabel `engagement-nara` berisi 15 link + saran komentar. Like & komentar DIPOSTING MANUAL oleh pemilik;
   jangan pernah mengotomatiskan like/komentar ke postingan orang lain (melanggar aturan Meta).
 - Jalankan manual dengan input `uji` = true untuk melihat draf tanpa memposting.
