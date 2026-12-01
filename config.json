@@ -21,7 +21,7 @@
   "gemini_model": "",
   "gen_max_per_day": 0,
   "image_aspect_ratio": "4:5",
-  "autoreply_enabled": false,
+  "autoreply_enabled": true,
   "autoreply_days": 7,
   "autoreply_max_per_run": 8,
   "autoreply_max_comment_age_hours": 72,
