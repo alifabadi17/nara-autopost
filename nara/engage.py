@@ -45,10 +45,16 @@ def _ts(value):
 
 
 def _allowed_links(post):
-    """Link boleh dibagikan di balasan hanya untuk postingan yang link-nya link toko biasa (bukan afiliasi)."""
-    if "bukan afiliasi" not in (post.get("reply_text") or "").lower():
-        return []
-    return [{"item": p.get("item"), "url": p.get("url")} for p in post.get("products", []) if p.get("url")]
+    """Link yang boleh dibagikan di balasan komentar: link afiliasi milik pemilik (affiliate_url), atau link
+    produk biasa hanya bila postingan itu memang memakai link biasa ("bukan afiliasi")."""
+    regular_ok = "bukan afiliasi" in (post.get("reply_text") or "").lower()
+    out = []
+    for p in post.get("products", []):
+        if p.get("affiliate_url"):
+            out.append({"item": p.get("item"), "url": p["affiliate_url"], "affiliate": True})
+        elif p.get("url") and regular_ok:
+            out.append({"item": p.get("item"), "url": p["url"], "affiliate": False})
+    return out
 
 
 def reply_prompt(post, thread, comment, links):
@@ -63,7 +69,7 @@ def reply_prompt(post, thread, comment, links):
              ""]
     if links:
         lines += ["Kalau penanya minta link/tempat beli, kamu BOLEH menyertakan maksimal 2 URL dari daftar ini",
-                  "(salin persis, jangan buat URL lain) dan tulis bahwa itu link toko biasa, bukan afiliasi:"]
+                  "(salin persis, jangan buat URL lain). Label link ditambahkan otomatis, jangan tulis sendiri:"]
         lines += [f"- {l['item']}: {l['url']}" for l in links]
     else:
         lines += ["Jangan menulis URL apa pun. Kalau ditanya link, bilang link produknya ada di balasan",
@@ -83,12 +89,13 @@ def check_reply(text, links, limit=300):
     text = (text or "").strip().strip('"').strip()
     if not text:
         return text, "balasan kosong"
-    allowed = {l["url"] for l in links}
-    for url in URL_RE.findall(text):
-        if url.rstrip(".,)!") not in allowed:
+    allowed = {l["url"]: l.get("affiliate", False) for l in links}
+    used = [u.rstrip(".,)!") for u in URL_RE.findall(text)]
+    for url in used:
+        if url not in allowed:
             return text, f"URL tidak dikenal: {url}"
-    if URL_RE.search(text) and "afiliasi" not in text.lower():
-        text += " (link toko biasa, bukan afiliasi)"
+    if used and "afiliasi" not in text.lower():
+        text += " (link afiliasi)" if any(allowed[u] for u in used) else " (link toko biasa, bukan afiliasi)"
     if len(text) > limit:
         return text, f"terlalu panjang ({len(text)} karakter)"
     return text, None

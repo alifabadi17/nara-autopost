@@ -25,7 +25,7 @@ GitHub Actions yang memposting; tugas Claude adalah mengisi antrean.
   "reply_text": "Balasan berisi link Shopee per item. Label (link afiliasi) ditambah otomatis.",
   "images": ["images/2026-11-08-kemeja-putih-1.jpg"],
   "image_prompt": "Prompt lengkap untuk Gem Nara Photo Studio",
-  "products": [{"item": "Kemeja putih oversized", "shop": "...", "url": "https://s.shopee.co.id/...", "price": 89000}]
+  "products": [{"item": "Kemeja putih oversized", "shop": "...", "url": "https://shopee.co.id/product/...", "affiliate_url": "https://s.shopee.co.id/...", "price": 89000}]
 }
 ```
 - Nama file = `id` + `.json`. Zona waktu WITA (+08:00). Slot default ada di `config.json`.
@@ -109,3 +109,6 @@ diperbarui tiap malam. Pakai ini untuk memilih hook dan jam yang berhasil.
   berlabel `engagement-nara` berisi 15 link + saran komentar. Like & komentar DIPOSTING MANUAL oleh pemilik;
   jangan pernah mengotomatiskan like/komentar ke postingan orang lain (melanggar aturan Meta).
 - Jalankan manual dengan input `uji` = true untuk melihat draf tanpa memposting.
+- Link afiliasi (1 Des 2026): pemilik punya link afiliasi Shopee (tag NaraThreads). Balasan link memakai format
+  `s.shopee.co.id/<kode>` (tanpa https, hemat karakter) dan ditutup "Link afiliasi Shopee · visual AI". Link toko
+  tidak menghasilkan komisi, jadi tetap pakai link produk per look. Simpan juga di `products[].affiliate_url`.

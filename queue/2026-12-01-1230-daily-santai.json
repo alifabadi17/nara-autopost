@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-01T12:30:00+08:00",
   "series": "pilih-outfit",
   "text": "Cuma mau keluar sebentar, tapi tetap pengin outfit-nya enak dilihat 🤎\n\n4 ide daily outfit buat ngopi, belanja kecil, atau jalan sore.\nKamu paling sering pakai gaya nomor berapa?\n\nVisual AI untuk inspirasi styling.",
-  "reply_text": "📌Tops: https://shopee.co.id/ecinos.id\n📌Bottoms: https://shopee.co.id/ecinos.id\n📌Bags:\n1, 4. https://shopee.co.id/product/391877048/15288522809\n2. https://shopee.co.id/product/391877048/19385076281\n3. https://shopee.co.id/product/948655074/24922439597\n📌Shoes: https://shopee.co.id/product/91815322/49302624650\n\nLink toko biasa, bukan afiliasi · visual AI",
+  "reply_text": "📌Tops:\n1. s.shopee.co.id/20xPSWguTm\n2. s.shopee.co.id/6q2fxE7lC6\n3. s.shopee.co.id/8AY3XfWr4E\n4. s.shopee.co.id/1W19bQJsnf\n📌Bottoms:\n1. s.shopee.co.id/7fbmwl4aVJ\n2, 3. s.shopee.co.id/BVlH8IfcP\n4. s.shopee.co.id/1BOJCoL9Td\n📌Bags:\n1, 4. s.shopee.co.id/6fjF12V5i2\n2. s.shopee.co.id/7VIM0ZRv19\n3. s.shopee.co.id/9079nI5YUA\n📌Shoes: s.shopee.co.id/9AQZzb4v9D\n\nLink afiliasi Shopee · visual AI",
   "images": [
     "images/2026-12-01-1230-daily-santai-1.png",
     "images/2026-12-01-1230-daily-santai-2.png",
@@ -17,59 +17,70 @@
     {
       "item": "ECINOS - Elio Oversized Raglan Top",
       "shop": "ecinos.id",
-      "url": "https://shopee.co.id/product/23077062/42383428799"
+      "url": "https://shopee.co.id/product/23077062/42383428799",
+      "affiliate_url": "https://s.shopee.co.id/20xPSWguTm"
     },
     {
       "item": "ECINOS - Daphne A-line Shorts",
       "shop": "ecinos.id",
-      "url": "https://shopee.co.id/product/23077062/56815757888"
+      "url": "https://shopee.co.id/product/23077062/56815757888",
+      "affiliate_url": "https://s.shopee.co.id/7fbmwl4aVJ"
     },
     {
       "item": "Hirakiya Afa Sling Bag",
       "shop": "Hirakiya Official Shop",
-      "url": "https://shopee.co.id/product/391877048/15288522809"
+      "url": "https://shopee.co.id/product/391877048/15288522809",
+      "affiliate_url": "https://s.shopee.co.id/6fjF12V5i2"
     },
     {
       "item": "Katakita Daisy Flatshoes",
       "shop": "Katakita Official Shop",
-      "url": "https://shopee.co.id/product/91815322/49302624650"
+      "url": "https://shopee.co.id/product/91815322/49302624650",
+      "affiliate_url": "https://s.shopee.co.id/9AQZzb4v9D"
     },
     {
       "item": "ECINOS - Aimee Ribbed Top",
       "shop": "ecinos.id",
-      "url": "https://shopee.co.id/product/23077062/44765774200"
+      "url": "https://shopee.co.id/product/23077062/44765774200",
+      "affiliate_url": "https://s.shopee.co.id/6q2fxE7lC6"
     },
     {
       "item": "ECINOS - DENIM Straight Jeans",
       "shop": "ecinos.id",
-      "url": "https://shopee.co.id/product/23077062/27115769223"
+      "url": "https://shopee.co.id/product/23077062/27115769223",
+      "affiliate_url": "https://s.shopee.co.id/BVlH8IfcP"
     },
     {
       "item": "Hirakiya Nisya Tote Bag",
       "shop": "Hirakiya Official Shop",
-      "url": "https://shopee.co.id/product/391877048/19385076281"
+      "url": "https://shopee.co.id/product/391877048/19385076281",
+      "affiliate_url": "https://s.shopee.co.id/7VIM0ZRv19"
     },
     {
       "item": "ECINOS - Marsh Button Up Tencel Tanktop",
       "shop": "ecinos.id",
-      "url": "https://shopee.co.id/product/23077062/48221924629"
+      "url": "https://shopee.co.id/product/23077062/48221924629",
+      "affiliate_url": "https://s.shopee.co.id/8AY3XfWr4E"
     },
     {
       "item": "TRND KIRA SB021",
       "shop": "TRND Style Indonesia",
-      "url": "https://shopee.co.id/product/948655074/24922439597"
+      "url": "https://shopee.co.id/product/948655074/24922439597",
+      "affiliate_url": "https://s.shopee.co.id/9079nI5YUA"
     },
     {
       "item": "ECINOS - Sasa Fitted Shirt",
       "shop": "ecinos.id",
-      "url": "https://shopee.co.id/product/23077062/48565778603"
+      "url": "https://shopee.co.id/product/23077062/48565778603",
+      "affiliate_url": "https://s.shopee.co.id/1W19bQJsnf"
     },
     {
       "item": "ECINOS - Emily Pleated Balloon Sweatpants",
       "shop": "ecinos.id",
-      "url": "https://shopee.co.id/product/23077062/54915753512"
+      "url": "https://shopee.co.id/product/23077062/54915753512",
+      "affiliate_url": "https://s.shopee.co.id/1BOJCoL9Td"
     }
   ],
-  "approval_note": "Pemilik meminta dijadwalkan pada 30 November 2026 (3 posting/hari). Link toko biasa, bukan afiliasi.",
+  "approval_note": "Pemilik meminta dijadwalkan pada 30 November 2026 (3 posting/hari). 1 Des: link diganti link afiliasi Shopee milik pemilik (tag NaraThreads).",
   "first_listed_at": "2026-11-30T13:35:31+00:00"
 }

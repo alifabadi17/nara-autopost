@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-02T12:30:00+08:00",
   "series": "pilih-outfit",
   "text": "warna lembut nggak harus jadi outfit yang itu-itu lagi 🌷\n\nroux pink + celana putih · blouse pink + denim vintage · hanni putih + skort garis.\n\npilih look 1, 2, atau 3?",
-  "reply_text": "📌Tops: https://shopee.co.id/ecinos.id\n📌Bottoms: https://shopee.co.id/ecinos.id\n📌Bags:\n1. https://shopee.co.id/product/948655074/24922439597\n2. https://shopee.co.id/product/391877048/15288522809\n3. https://shopee.co.id/product/391877048/19385076281\n📌Shoes:\n1. https://shopee.co.id/product/256232958/44226983256\n2. https://shopee.co.id/product/91815322/49302624650\n3. https://shopee.co.id/product/256232958/10911384631\n\nLink toko biasa, bukan afiliasi · visual AI",
+  "reply_text": "📌Tops:\n1. s.shopee.co.id/80EdLMXUPD\n2. s.shopee.co.id/7pvD943xAK\n3. s.shopee.co.id/qlSoCMQ9b\n📌Bottoms:\n1. s.shopee.co.id/1CL4pJIxM\n2. s.shopee.co.id/BVlH8IfcP\n3. s.shopee.co.id/LpBTRI2HS\n📌Bags:\n1. s.shopee.co.id/9079nI5YUA\n2. s.shopee.co.id/6fjF12V5i2\n3. s.shopee.co.id/7VIM0ZRv19\n📌Shoes:\n1. s.shopee.co.id/70M5PeTp24\n2. s.shopee.co.id/9AQZzb4v9D\n3. s.shopee.co.id/6q2fDN8TWi\n\nLink afiliasi Shopee · visual AI",
   "images": [
     "images/2026-12-02-1230-warna-lembut-1.png",
     "images/2026-12-02-1230-warna-lembut-2.png",
@@ -16,64 +16,76 @@
     {
       "item": "ECINOS - Roux Two-Tone Double Zip Cardigan",
       "shop": "ecinos.id",
-      "url": "https://shopee.co.id/product/23077062/40014351480"
+      "url": "https://shopee.co.id/product/23077062/40014351480",
+      "affiliate_url": "https://s.shopee.co.id/80EdLMXUPD"
     },
     {
       "item": "ECINOS - Museum 2.0 Pants",
       "shop": "ecinos.id",
-      "url": "https://shopee.co.id/product/23077062/22128856885"
+      "url": "https://shopee.co.id/product/23077062/22128856885",
+      "affiliate_url": "https://s.shopee.co.id/1CL4pJIxM"
     },
     {
       "item": "TRND KIRA SB021",
       "shop": "TRND Style Indonesia",
-      "url": "https://shopee.co.id/product/948655074/24922439597"
+      "url": "https://shopee.co.id/product/948655074/24922439597",
+      "affiliate_url": "https://s.shopee.co.id/9079nI5YUA"
     },
     {
       "item": "Magdiel Grace Sandal Heels",
       "shop": "Magdiel Official Store",
-      "url": "https://shopee.co.id/product/256232958/44226983256"
+      "url": "https://shopee.co.id/product/256232958/44226983256",
+      "affiliate_url": "https://s.shopee.co.id/70M5PeTp24"
     },
     {
       "item": "ECINOS - Drawstring Cotton Blouse",
       "shop": "ecinos.id",
-      "url": "https://shopee.co.id/product/23077062/44006815471"
+      "url": "https://shopee.co.id/product/23077062/44006815471",
+      "affiliate_url": "https://s.shopee.co.id/7pvD943xAK"
     },
     {
       "item": "ECINOS - DENIM Straight Jeans",
       "shop": "ecinos.id",
-      "url": "https://shopee.co.id/product/23077062/27115769223"
+      "url": "https://shopee.co.id/product/23077062/27115769223",
+      "affiliate_url": "https://s.shopee.co.id/BVlH8IfcP"
     },
     {
       "item": "Hirakiya Afa Sling Bag",
       "shop": "Hirakiya Official Shop",
-      "url": "https://shopee.co.id/product/391877048/15288522809"
+      "url": "https://shopee.co.id/product/391877048/15288522809",
+      "affiliate_url": "https://s.shopee.co.id/6fjF12V5i2"
     },
     {
       "item": "Katakita Daisy Flatshoes",
       "shop": "Katakita Official Shop",
-      "url": "https://shopee.co.id/product/91815322/49302624650"
+      "url": "https://shopee.co.id/product/91815322/49302624650",
+      "affiliate_url": "https://s.shopee.co.id/9AQZzb4v9D"
     },
     {
       "item": "ECINOS - Hanni Knitted Cardigan",
       "shop": "ecinos.id",
-      "url": "https://shopee.co.id/product/23077062/22353090660"
+      "url": "https://shopee.co.id/product/23077062/22353090660",
+      "affiliate_url": "https://s.shopee.co.id/qlSoCMQ9b"
     },
     {
       "item": "ECINOS - Solene Pleated Mini Skort",
       "shop": "ecinos.id",
-      "url": "https://shopee.co.id/product/23077062/47500496781"
+      "url": "https://shopee.co.id/product/23077062/47500496781",
+      "affiliate_url": "https://s.shopee.co.id/LpBTRI2HS"
     },
     {
       "item": "Hirakiya Nisya Tote Bag",
       "shop": "Hirakiya Official Shop",
-      "url": "https://shopee.co.id/product/391877048/19385076281"
+      "url": "https://shopee.co.id/product/391877048/19385076281",
+      "affiliate_url": "https://s.shopee.co.id/7VIM0ZRv19"
     },
     {
       "item": "Magdiel Valen Heels Tali 5 cm",
       "shop": "Magdiel Official Store",
-      "url": "https://shopee.co.id/product/256232958/10911384631"
+      "url": "https://shopee.co.id/product/256232958/10911384631",
+      "affiliate_url": "https://s.shopee.co.id/6q2fDN8TWi"
     }
   ],
-  "approval_note": "Pemilik meminta dijadwalkan pada 30 November 2026 (3 posting/hari). Link toko biasa, bukan afiliasi.",
+  "approval_note": "Pemilik meminta dijadwalkan pada 30 November 2026 (3 posting/hari). 1 Des: link diganti link afiliasi Shopee milik pemilik (tag NaraThreads).",
   "first_listed_at": "2026-11-30T13:35:31+00:00"
 }

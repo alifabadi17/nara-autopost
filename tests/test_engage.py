@@ -79,6 +79,16 @@ class AutoReplyTest(unittest.TestCase):
         th, _, notes = self.run_it(convo, {"action": "reply", "text": "halo"})
         self.assertEqual(len(th.sent), 2)
 
+    def test_affiliate_links_labelled(self):
+        post = dict(POST, products=[{"item": "Cargo", "url": "https://shopee.co.id/product/1/2",
+                                     "affiliate_url": "https://s.shopee.co.id/abc"}])
+        links = engage._allowed_links(post)
+        self.assertEqual(links[0]["url"], "https://s.shopee.co.id/abc")
+        text, problem = engage.check_reply("ini kak https://s.shopee.co.id/abc", links)
+        self.assertIsNone(problem)
+        self.assertTrue(text.endswith("(link afiliasi)"))
+        self.assertIsNotNone(engage.check_reply("https://shopee.co.id/product/1/2", links)[1])
+
     def test_no_links_for_affiliate_posts(self):
         post = dict(POST, reply_text="link di sini (link afiliasi)")
         self.assertEqual(engage._allowed_links(post), [])
