@@ -167,7 +167,12 @@ def run_autoreply(threads, gen, posts, cfg, state, now=None, dry_run=False, log=
                     notes.append(f"[uji] @{comment.get('username')}: {comment.get('text', '')[:80]!r} → {text!r}")
                     continue  # mode uji: jangan tandai sudah ditangani
                 else:
-                    record.update(action="reply", text=text, reply_id=threads.post(text, reply_to_id=comment["id"]))
+                    try:
+                        reply_id = threads.post(text, reply_to_id=comment["id"])
+                    except Exception as e:  # noqa: BLE001
+                        notes.append(f"GAGAL membalas @{comment.get('username')}: {e}")
+                        continue  # coba lagi putaran berikutnya
+                    record.update(action="reply", text=text, reply_id=reply_id)
                     sent += 1
                     notes.append(f"balas @{comment.get('username')}: {text!r}")
                     time.sleep(pause)
@@ -265,3 +270,15 @@ def run_engage(threads, gen, gh, cfg, state, now=None, dry_run=False, log=print)
         state["engage_seen"][item["id"]] = {"at": now.isoformat(timespec="seconds")}
     title = "Engagement harian " + core.fmt_local(now, cfg).rsplit(" ", 2)[0]
     return gh.replace_engage_issue(title, body)
+
+
+def sample_reply(gen, posts):
+    """Untuk mode uji: buat contoh balasan atas komentar rekaan, supaya model dan gaya bisa dicek."""
+    posted = [p for p in posts if p.get("status") == "posted" and p.get("threads_id")]
+    if not posted:
+        return None
+    post = sorted(posted, key=lambda p: p.get("posted_at", ""))[-1]
+    comment = {"username": "contoh", "text": "aku pilih nomor 2, cardigannya lucu! ini beli di mana kak?"}
+    answer = gen(reply_prompt(post, [], comment, _allowed_links(post))) or {}
+    text, problem = check_reply(answer.get("text"), _allowed_links(post))
+    return f"[contoh] {comment['text']!r} → {answer.get('action')}: {text!r}" + (f" (DITOLAK: {problem})" if problem else "")

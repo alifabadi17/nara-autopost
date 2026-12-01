@@ -204,6 +204,8 @@ def cmd_balas_komentar(dry_run):
     notes = engage.run_autoreply(_threads(), gen, core.load_posts(), cfg, state, dry_run=dry_run)
     if not dry_run:
         engage.save_state(state)
+    if dry_run:
+        notes.append(engage.sample_reply(gen, core.load_posts()) or "tidak ada postingan untuk contoh")
     lines = [f"model: {gen.model or '-'}"] + (notes or ["tidak ada komentar baru"])
     print("\n".join(lines))
     _summary(["# Balas komentar" + (" (uji, tidak diposting)" if dry_run else "")] + lines)
