@@ -112,3 +112,8 @@ diperbarui tiap malam. Pakai ini untuk memilih hook dan jam yang berhasil.
 - Link afiliasi (1 Des 2026): pemilik punya link afiliasi Shopee (tag NaraThreads). Balasan link memakai format
   `s.shopee.co.id/<kode>` (tanpa https, hemat karakter) dan ditutup "Link afiliasi Shopee · visual AI". Link toko
   tidak menghasilkan komisi, jadi tetap pakai link produk per look. Simpan juga di `products[].affiliate_url`.
+
+## Gambar tajam & cerah di feed
+Threads menampilkan foto carousel di feed hanya ~224x280 px. `nara/watermark.py` `enhance()` (dipanggil `prepare()` dan `python -m nara optimize`)
+mencerahkan tone tengah, menambah sedikit kontras/warna, clarity, dan penajaman. Gambar yang sudah diolah dicatat di
+`images/.enhanced.json` supaya tidak diolah dua kali. Workflow post menjalankan `watermark` lalu `optimize`.

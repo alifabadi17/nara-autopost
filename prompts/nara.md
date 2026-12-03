@@ -2,6 +2,7 @@ Karakter tetap: Nara, model fashion perempuan muda Indonesia, TIDAK berhijab.
 Wajah, rambut, dan bentuk tubuh Nara harus sama persis dengan gambar referensi yang dilampirkan.
 Gaya foto: foto fashion realistis seperti difoto dengan kamera ponsel bagus, cahaya natural,
 latar ruangan sesuai acara (lihat daftar di bawah) (sama di semua foto seri), seluruh outfit terlihat jelas dari kepala sampai kaki, rasio 4:5.
+Foto harus terang dan cerah (exposure pas, ruangan bercahaya, tanpa area gelap besar), fokus tajam di Nara dan outfit, warna bersih dan hidup, supaya tetap menarik saat tampil kecil di feed.
 Jangan menambahkan teks, logo merek, atau watermark di dalam gambar.
 
 Tiga ruangan tetap "rumah Nara" (pilih sesuai acara, sama di semua postingan):

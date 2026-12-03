@@ -384,3 +384,23 @@ class PrepareTest(unittest.TestCase):
         Image.new("RGBA", (1122, 1402), (10, 20, 30, 255)).save(buf, "PNG")
         out = Image.open(io.BytesIO(wm.watermark_bytes(buf.getvalue(), "@nara.mixmatch")))
         self.assertEqual((out.size, out.mode, out.format), ((1080, 1350), "RGB", "PNG"))
+
+    def test_optimize_pending_enhances_once(self):
+        import io, json, shutil, tempfile
+        from pathlib import Path
+        from PIL import Image, ImageStat
+        from nara import watermark as wm
+        root = Path(tempfile.mkdtemp())
+        try:
+            (root / "images").mkdir()
+            buf = io.BytesIO()
+            Image.new("RGB", (1080, 1350), (60, 70, 80)).save(buf, "PNG")
+            (root / "images/a.png").write_bytes(buf.getvalue())
+            posts = [{"status": "draft", "images": ["images/a.png"]}]
+            self.assertEqual(wm.optimize_pending(posts, root, log=lambda *a: None), 1)
+            img = Image.open(root / "images/a.png")
+            self.assertEqual(img.size, (1080, 1350))
+            self.assertGreater(ImageStat.Stat(img.convert("L")).mean[0], 80)
+            self.assertEqual(wm.optimize_pending(posts, root, log=lambda *a: None), 0)
+        finally:
+            shutil.rmtree(root)
