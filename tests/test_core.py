@@ -373,3 +373,14 @@ class BoardTest(unittest.TestCase):
                                         log=lambda *a: None), 0)
         finally:
             shutil.rmtree(root)
+
+
+class PrepareTest(unittest.TestCase):
+    def test_rgba_png_becomes_1080x1350_rgb(self):
+        import io
+        from PIL import Image
+        from nara import watermark as wm
+        buf = io.BytesIO()
+        Image.new("RGBA", (1122, 1402), (10, 20, 30, 255)).save(buf, "PNG")
+        out = Image.open(io.BytesIO(wm.watermark_bytes(buf.getvalue(), "@nara.mixmatch")))
+        self.assertEqual((out.size, out.mode, out.format), ((1080, 1350), "RGB", "PNG"))

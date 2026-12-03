@@ -229,6 +229,13 @@ def cmd_engagement(dry_run):
     return 0
 
 
+def cmd_optimize():
+    from .watermark import optimize_pending
+    n = optimize_pending(core.load_posts(), core.REPO_ROOT)
+    print(f"{n} gambar dirapikan untuk Threads.")
+    return 0
+
+
 def cmd_whoami():
     me = _threads().me()
     print(f"Token valid untuk @{me.get('username')} (id {me.get('id')}).")
@@ -266,6 +273,8 @@ def main(argv):
             return cmd_balas_komentar(dry)
         if cmd == "engagement":
             return cmd_engagement(dry)
+        if cmd == "optimize":
+            return cmd_optimize()
         if cmd == "whoami":
             return cmd_whoami()
     except ThreadsError as e:

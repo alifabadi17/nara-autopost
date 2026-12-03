@@ -40,6 +40,7 @@ jobs:
           python3 -m nara generate
           python3 -m nara boards
           python3 -m nara watermark
+          python3 -m nara optimize
           git add images queue
           if ! git diff --cached --quiet; then
             git commit -q -m "Watermark gambar"

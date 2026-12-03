@@ -95,18 +95,53 @@ def _png_merge(original, new):
     return b"".join(out)
 
 
+TARGET = (1080, 1350)  # ukuran yang dipakai Threads/Instagram untuk 4:5
+
+
+def prepare(img):
+    """Siapkan gambar untuk Threads: tanpa transparansi, tepat 1080x1350 bila rasionya 4:5,
+    dan sedikit dipertajam supaya tidak terlihat kabur setelah dikompres Threads."""
+    from PIL import Image, ImageFilter
+    if img.mode in ("RGBA", "LA", "P"):
+        rgba = img.convert("RGBA")
+        bg = Image.new("RGB", rgba.size, (255, 255, 255))
+        bg.paste(rgba, mask=rgba.split()[3])
+        img = bg
+    else:
+        img = img.convert("RGB")
+    w, h = img.size
+    tw, th = TARGET
+    if abs(w / h - tw / th) < 0.02 and (w, h) != TARGET:
+        img = img.resize(TARGET, Image.LANCZOS)
+    elif w > tw:
+        img = img.resize((tw, round(h * tw / w)), Image.LANCZOS)
+    return img.filter(ImageFilter.UnsharpMask(radius=1.2, percent=60, threshold=2))
+
+
+def _encode(img, fmt, icc, original):
+    buf = io.BytesIO()
+    if fmt == "PNG":
+        img.save(buf, "PNG", icc_profile=icc, optimize=True)
+        return _png_merge(original, buf.getvalue())
+    img.save(buf, "JPEG", quality=95, subsampling=0, icc_profile=icc)
+    return _jpeg_insert(buf.getvalue(), _jpeg_segments(original, JPEG_KEEP))
+
+
+def optimize_bytes(data):
+    """Hanya siapkan ukuran/ketajaman (untuk gambar yang sudah diberi watermark)."""
+    from PIL import Image
+    img = Image.open(io.BytesIO(data))
+    fmt = (img.format or "").upper()
+    return _encode(prepare(img), fmt, img.info.get("icc_profile"), data)
+
+
 def watermark_bytes(data, text):
     from PIL import Image
     img = Image.open(io.BytesIO(data))
     fmt = (img.format or "").upper()
     icc = img.info.get("icc_profile")
-    marked = _draw(img, text)
-    buf = io.BytesIO()
-    if fmt == "PNG":
-        marked.save(buf, "PNG", icc_profile=icc, optimize=True)
-        return _png_merge(data, buf.getvalue())
-    marked.convert("RGB").save(buf, "JPEG", quality=92, icc_profile=icc)
-    return _jpeg_insert(buf.getvalue(), _jpeg_segments(data, JPEG_KEEP))
+    marked = _draw(prepare(img), text).convert("RGB")
+    return _encode(marked, fmt, icc, data)
 
 
 def sha(data):
@@ -140,4 +175,32 @@ def process_dir(images_dir, text, log=print):
         log(f"watermark: {p.name}")
     if done:
         (images_dir / MANIFEST).write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n")
+    return done
+
+
+def optimize_pending(posts, root, log=print):
+    """Rapikan gambar draft yang sudah diberi watermark tapi belum 1080x1350 RGB."""
+    from PIL import Image
+    root = Path(root)
+    done = 0
+    for post in posts:
+        if post.get("status", "draft") != "draft":
+            continue
+        for rel in post.get("images") or []:
+            path = root / rel
+            if not path.exists() or "images/ref/" in rel:
+                continue
+            with Image.open(path) as im:
+                ok = im.size == TARGET and im.mode == "RGB"
+            if ok:
+                continue
+            manifest = load_manifest(path.parent)
+            was_marked = manifest.get(path.name) == sha(path.read_bytes())
+            out = optimize_bytes(path.read_bytes())
+            path.write_bytes(out)
+            if was_marked:
+                manifest[path.name] = sha(out)
+                (path.parent / MANIFEST).write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n")
+            done += 1
+            log(f"dirapikan: {rel}")
     return done
