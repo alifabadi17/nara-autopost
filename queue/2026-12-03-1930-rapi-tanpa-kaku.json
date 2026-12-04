@@ -91,7 +91,6 @@
   "threads_id": "17916758004483128",
   "posted_at": "2026-12-03T13:12:54+00:00",
   "permalink": "https://www.threads.com/@nara.mixmatch/post/DgfNcBMkfo_",
-  "reply_status": "menunggu: 21/300 views",
   "views_at_check": 21,
   "insights": {
     "views": 20,
@@ -101,5 +100,6 @@
     "quotes": 0,
     "shares": 0
   },
-  "insights_at": "2026-12-03T17:40:11+00:00"
+  "insights_at": "2026-12-03T17:40:11+00:00",
+  "reply_skipped": "hanya 21 views setelah 24 jam (standar 300)"
 }
