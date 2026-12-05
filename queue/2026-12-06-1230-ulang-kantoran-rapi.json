@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-06-1230-ulang-kantoran-rapi",
+  "status": "draft",
+  "scheduled_at": "2026-12-06T12:30:00+08:00",
+  "series": "pilih-outfit",
+  "text": "Biar pagi nggak habis buat mikir: besok ke kantor pakai apa? ☕\n\n4 ide outfit kerja, dari blazer rapi sampai cardigan dengan sedikit warna.\nKamu tim celana bahan atau rok midi?\n\nVisual AI untuk inspirasi styling.",
+  "reply_text": "📌Tops:\n1. s.shopee.co.id/1CLodgDFE\n2. s.shopee.co.id/7VIMkS5DqI\n3. s.shopee.co.id/qlSoC8Of8\n4. https://shopee.co.id/product/23077062/48959764874\n📌Bottoms:\n1. s.shopee.co.id/907AXCTgNR\n2. s.shopee.co.id/1BOJCo77zA\n3. s.shopee.co.id/gS2bt9207\n4. s.shopee.co.id/2Vtg3SNHLA\n📌Bags:\n1. s.shopee.co.id/6fjF12V5i2\n2. s.shopee.co.id/9079nI5YUA\n3, 4. s.shopee.co.id/7VIM0ZRv19\n📌Shoes: s.shopee.co.id/9AQZzb4v9D\n\nLink s.shopee = link afiliasi · visual AI",
+  "images": [
+    "images/2026-12-06-1230-ulang-kantoran-rapi-1.png",
+    "images/2026-12-06-1230-ulang-kantoran-rapi-2.png",
+    "images/2026-12-06-1230-ulang-kantoran-rapi-3.png",
+    "images/2026-12-06-1230-ulang-kantoran-rapi-4.png"
+  ],
+  "ai_image": true,
+  "image_source": "openai-imagegen",
+  "products": [
+    {
+      "item": "ECINOS - Andrea Tailored Fitted Blazer",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/48959764874"
+    },
+    {
+      "item": "ECINOS - Accountant Ankle Pants",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/24626718016",
+      "affiliate_url": "https://s.shopee.co.id/2Vtg3SNHLA"
+    },
+    {
+      "item": "Hirakiya Nisya Tote Bag",
+      "shop": "Hirakiya Official Shop",
+      "url": "https://shopee.co.id/product/391877048/19385076281",
+      "affiliate_url": "https://s.shopee.co.id/7VIM0ZRv19"
+    },
+    {
+      "item": "Katakita Daisy Flatshoes",
+      "shop": "Katakita Official Shop",
+      "url": "https://shopee.co.id/product/91815322/49302624650",
+      "affiliate_url": "https://s.shopee.co.id/9AQZzb4v9D"
+    },
+    {
+      "item": "ECINOS - Shiv Cotton Polo Top",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/50909739495",
+      "affiliate_url": "https://s.shopee.co.id/1CLodgDFE"
+    },
+    {
+      "item": "ECINOS - Panel Wool Flared Skirt",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/42006827321",
+      "affiliate_url": "https://s.shopee.co.id/907AXCTgNR"
+    },
+    {
+      "item": "Hirakiya Afa Sling Bag",
+      "shop": "Hirakiya Official Shop",
+      "url": "https://shopee.co.id/product/391877048/15288522809",
+      "affiliate_url": "https://s.shopee.co.id/6fjF12V5i2"
+    },
+    {
+      "item": "ECINOS - Cher Fitted Cardigan",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/46762525195",
+      "affiliate_url": "https://s.shopee.co.id/7VIMkS5DqI"
+    },
+    {
+      "item": "ECINOS Elene Pleated Midi Skirt",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/53350471976",
+      "affiliate_url": "https://s.shopee.co.id/1BOJCo77zA"
+    },
+    {
+      "item": "TRND KIRA SB021",
+      "shop": "TRND Style Indonesia",
+      "url": "https://shopee.co.id/product/948655074/24922439597",
+      "affiliate_url": "https://s.shopee.co.id/9079nI5YUA"
+    },
+    {
+      "item": "ECINOS - Office Shirt",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/19116285391",
+      "affiliate_url": "https://s.shopee.co.id/qlSoC8Of8"
+    },
+    {
+      "item": "ECINOS - Harper Pleated Straight Trousers",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/50259744513",
+      "affiliate_url": "https://s.shopee.co.id/gS2bt9207"
+    }
+  ],
+  "approval_note": "Posting ulang cadangan (urutan look diputar) — diminta pemilik 5 Des 2026 karena antrean habis. Link afiliasi dari paket asli.",
+  "reposted_from": "2026-12-01-1930-kantoran-rapi"
+}

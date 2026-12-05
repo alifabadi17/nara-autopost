@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-05-1930-ulang-mint-garis-kuning",
+  "status": "draft",
+  "scheduled_at": "2026-12-05T19:30:00+08:00",
+  "series": "pilih-outfit",
+  "text": "bosen outfit aman terus? coba 3 padu padan ini 👀\n\ncardigan garis + flare jeans, kuning + rok mermaid, atau mint + cargo.\n\npaling kamu banget: 1, 2, atau 3?",
+  "reply_text": "📌Tops:\n1. s.shopee.co.id/70M5Pg7qBn\n2. s.shopee.co.id/7VIM0b5wAu\n3. s.shopee.co.id/7AfVbz7Cqo\n📌Bottoms:\n1. s.shopee.co.id/8AY3XfGM95\n2. s.shopee.co.id/114t0VLmoa\n3. s.shopee.co.id/9AQajVT32S\n📌Bags:\n1. s.shopee.co.id/7VIM0ZRv19\n2. s.shopee.co.id/6fjF12V5i2\n3. s.shopee.co.id/9079nI5YUA\n📌Shoes:\n1. s.shopee.co.id/70M5PeTp24\n2. s.shopee.co.id/6q2fDN8TWi\n3. s.shopee.co.id/9AQZzb4v9D\n\nLink afiliasi Shopee · visual AI",
+  "images": [
+    "images/2026-12-05-1930-ulang-mint-garis-kuning-1.png",
+    "images/2026-12-05-1930-ulang-mint-garis-kuning-2.png",
+    "images/2026-12-05-1930-ulang-mint-garis-kuning-3.png"
+  ],
+  "ai_image": true,
+  "image_source": "openai-imagegen",
+  "products": [
+    {
+      "item": "ECINOS - Cherise Cable Knitted Top",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/42414316530",
+      "affiliate_url": "https://s.shopee.co.id/7AfVbz7Cqo"
+    },
+    {
+      "item": "ECINOS - Darkest Cargo Pants",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/12896330770",
+      "affiliate_url": "https://s.shopee.co.id/9AQajVT32S"
+    },
+    {
+      "item": "TRND KIRA SB021",
+      "shop": "TRND Style Indonesia",
+      "url": "https://shopee.co.id/product/948655074/24922439597",
+      "affiliate_url": "https://s.shopee.co.id/9079nI5YUA"
+    },
+    {
+      "item": "Katakita Daisy Flatshoes",
+      "shop": "Katakita Official Shop",
+      "url": "https://shopee.co.id/product/91815322/49302624650",
+      "affiliate_url": "https://s.shopee.co.id/9AQZzb4v9D"
+    },
+    {
+      "item": "ECINOS - Rosie Layered Double-Zip Cardigan",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/56802816641",
+      "affiliate_url": "https://s.shopee.co.id/70M5Pg7qBn"
+    },
+    {
+      "item": "ECINOS - DENIM Flared Jeans",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/25037700467",
+      "affiliate_url": "https://s.shopee.co.id/8AY3XfGM95"
+    },
+    {
+      "item": "Hirakiya Nisya Tote Bag",
+      "shop": "Hirakiya Official Shop",
+      "url": "https://shopee.co.id/product/391877048/19385076281",
+      "affiliate_url": "https://s.shopee.co.id/7VIM0ZRv19"
+    },
+    {
+      "item": "Magdiel Grace Sandal Heels",
+      "shop": "Magdiel Official Store",
+      "url": "https://shopee.co.id/product/256232958/44226983256",
+      "affiliate_url": "https://s.shopee.co.id/70M5PeTp24"
+    },
+    {
+      "item": "ECINOS - Flo Knitted Polo Top",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/23378585924",
+      "affiliate_url": "https://s.shopee.co.id/7VIM0b5wAu"
+    },
+    {
+      "item": "ECINOS - Lunar Mermaid Skirt",
+      "shop": "ecinos.id",
+      "url": "https://shopee.co.id/product/23077062/22518790543",
+      "affiliate_url": "https://s.shopee.co.id/114t0VLmoa"
+    },
+    {
+      "item": "Hirakiya Afa Sling Bag",
+      "shop": "Hirakiya Official Shop",
+      "url": "https://shopee.co.id/product/391877048/15288522809",
+      "affiliate_url": "https://s.shopee.co.id/6fjF12V5i2"
+    },
+    {
+      "item": "Magdiel Valen Heels Tali 5 cm",
+      "shop": "Magdiel Official Store",
+      "url": "https://shopee.co.id/product/256232958/10911384631",
+      "affiliate_url": "https://s.shopee.co.id/6q2fDN8TWi"
+    }
+  ],
+  "approval_note": "Posting ulang cadangan (urutan look diputar) — diminta pemilik 5 Des 2026 karena antrean habis. Link afiliasi dari paket asli.",
+  "reposted_from": "2026-12-01-0800-mint-garis-kuning"
+}
