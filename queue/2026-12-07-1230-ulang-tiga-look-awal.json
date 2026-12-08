@@ -1,6 +1,6 @@
 {
   "id": "2026-12-07-1230-ulang-tiga-look-awal",
-  "status": "draft",
+  "status": "failed",
   "scheduled_at": "2026-12-07T12:30:00+08:00",
   "series": "pilih-outfit",
   "text": "kalau hari ini harus pilih satu, kamu pilih yang mana? 👀\n\n1. kemeja pink + plisket hitam\n2. putih + rok rajut\n3. merah + motif bunga\n\ntasnya ikut ganti, mood-nya juga. tim 1, 2, atau 3?",
@@ -89,6 +89,6 @@
   "approval_note": "Posting ulang cadangan (urutan look diputar) — diminta pemilik 5 Des 2026 karena antrean habis. Link afiliasi dari paket asli.",
   "reposted_from": "2026-12-02-1930-tiga-look-awal",
   "first_listed_at": "2026-12-05T05:57:20+00:00",
-  "attempts": 2,
-  "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AU7TSVl7iIeEAkXfYQzZXwv\"}}"
+  "attempts": 3,
+  "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ax_Tbv3aDm9wgd9QFi2Ho69\"}}"
 }
