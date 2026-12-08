@@ -1,6 +1,6 @@
 {
   "id": "2026-12-07-1930-ulang-warna-tekstur",
-  "status": "draft",
+  "status": "failed",
   "scheduled_at": "2026-12-07T19:30:00+08:00",
   "series": "pilih-outfit",
   "text": "kalau outfit terasa datar, coba mainkan teksturnya 👀\n\npolo olive + jeans flare · kemeja coffee + skort linen · cable knit biru + rok panel.\n\npilih look 1, 2, atau 3?",
@@ -88,6 +88,6 @@
   "approval_note": "Posting ulang cadangan (urutan look diputar) — diminta pemilik 5 Des 2026 karena antrean habis. Link afiliasi dari paket asli.",
   "reposted_from": "2026-12-03-0800-warna-tekstur",
   "first_listed_at": "2026-12-05T05:57:20+00:00",
-  "attempts": 2,
-  "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AXC7qT9BdDdAwr7UpU-9ZD7\"}}"
+  "attempts": 3,
+  "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A_niiuuwmIUXYV62uRrIFRu\"}}"
 }

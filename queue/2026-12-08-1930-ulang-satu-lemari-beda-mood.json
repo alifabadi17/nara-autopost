@@ -87,5 +87,7 @@
   ],
   "approval_note": "Posting ulang cadangan (urutan look diputar) — diminta pemilik 5 Des 2026 karena antrean habis. Link afiliasi dari paket asli.",
   "reposted_from": "2026-12-04-0800-satu-lemari-beda-mood",
-  "first_listed_at": "2026-12-05T05:57:20+00:00"
+  "first_listed_at": "2026-12-05T05:57:20+00:00",
+  "attempts": 1,
+  "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AFVN8LaplEWFu4CSDgTRc0X\"}}"
 }
