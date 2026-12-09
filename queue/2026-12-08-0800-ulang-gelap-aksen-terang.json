@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-0800-ulang-gelap-aksen-terang",
-  "status": "draft",
+  "status": "failed",
   "scheduled_at": "2026-12-08T08:00:00+08:00",
   "series": "pilih-outfit",
   "text": "tim warna gelap, pilih pasangan bawahanmu 🖤\n\npolo navy + skort taupe · kemeja teal + rok mermaid · burgundy + cargo.\n\npilih look 1, 2, atau 3?",
@@ -89,6 +89,6 @@
   "approval_note": "Posting ulang cadangan (urutan look diputar) — diminta pemilik 5 Des 2026 karena antrean habis. Link afiliasi dari paket asli.",
   "reposted_from": "2026-12-03-1230-gelap-aksen-terang",
   "first_listed_at": "2026-12-05T05:57:20+00:00",
-  "attempts": 2,
-  "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AwrfexYBQGbI3MVXqYfBdZU\"}}"
+  "attempts": 3,
+  "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Aondjy_45X0wgslBcearcTw\"}}"
 }
