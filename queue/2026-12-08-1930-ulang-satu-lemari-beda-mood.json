@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-1930-ulang-satu-lemari-beda-mood",
-  "status": "draft",
+  "status": "failed",
   "scheduled_at": "2026-12-08T19:30:00+08:00",
   "series": "pilih-outfit",
   "text": "satu lemari, beda mood ✨\n\nvest buat tampil rapi, biru muda buat santai, atau merah buat sedikit warna.\n\nhari ini kamu paling pengen pakai look nomor berapa?",
@@ -88,6 +88,6 @@
   "approval_note": "Posting ulang cadangan (urutan look diputar) — diminta pemilik 5 Des 2026 karena antrean habis. Link afiliasi dari paket asli.",
   "reposted_from": "2026-12-04-0800-satu-lemari-beda-mood",
   "first_listed_at": "2026-12-05T05:57:20+00:00",
-  "attempts": 2,
-  "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A83oBGFoPYq5ETZGzgjDL7k\"}}"
+  "attempts": 3,
+  "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AdTGFsuhEdvsxx6XAdliztr\"}}"
 }
